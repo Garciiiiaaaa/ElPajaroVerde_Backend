@@ -31,3 +31,17 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Entorno local / secretos ###
+.env
+.env.*
+!.env.example
+application-local.properties
+application-local.yml
+application-*.local.properties
+application-*.local.yml
+
+### Logs / SO ###
+*.log
+.DS_Store
+Thumbs.db
